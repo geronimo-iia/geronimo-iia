@@ -34,6 +34,7 @@ The Rust work is where I take an idea seriously enough to implement it from scra
 
 ### Rust
 
+- **[xform](https://github.com/geronimo-iia/xform)** — Loop-fused monadic transducers and behavior trees compiled into flat, zero-allocation state machines for sync/async push & pull pipelines — pure safe Rust, `#![no_std]`, zero proc-macros
 - **[sokm-core](https://github.com/geronimo-iia/sokm-core)** — Self-Organizing Kernel Memory — incremental associative learning without backprop or batch training, implementing Hoya (2005)
 - **[spsc-ring](https://github.com/geronimo-iia/spsc-ring)** — Lock-free SPSC ring buffer — sequence-number protocol, cache-line padded, zero dependencies
 - **[spma](https://github.com/geronimo-iia/spma)** — Unsupervised anomaly detection for discrete event sequences via MDL-based grammar induction (SP Multiple Alignment) — F1=0.893 on HDFS, no labels
